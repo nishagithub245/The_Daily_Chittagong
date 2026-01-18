@@ -23,7 +23,7 @@ while ($row = $articles->fetch_assoc()) {
     ");
 }
 
-/* ---------- STEP 2: Update readerlookup (Task G extra) ---------- */
+/* ---------- STEP 2: Update readerlookup ---------- */
 $query = "
     SELECT readername,
            GROUP_CONCAT(likeid ORDER BY likeid SEPARATOR '~') AS ids
